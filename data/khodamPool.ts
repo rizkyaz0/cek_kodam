@@ -49,7 +49,7 @@ export const khodamPool: Khodam[] = [
     },
     {
         id: 6,
-        name: "Hanip silat",
+        name: "Yanto Senam",
         image: "/memes/panda.jpg",
         sound: "/sounds/fahhhhhhhhhhhhhh.mp3",
         description:
